@@ -43,9 +43,16 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 
 <div align="center">
 
+**Languages, desktop and mobile**
+
+<img src="https://skillicons.dev/icons?i=java,cpp,kotlin&theme=dark" alt="Java, C++, Kotlin"/>
+
+<img src="https://img.shields.io/badge/JavaFX-242938?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
+<img src="https://img.shields.io/badge/Android-242938?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+
 **Web**
 
-<img src="https://skillicons.dev/icons?i=js,react,vite,tailwind,nodejs,express,mysql&theme=dark" alt="JavaScript, React, Vite, Tailwind CSS, Node.js, Express, MySQL"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,php,mysql&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL"/>
 
 **AI and computer vision**
 
@@ -53,10 +60,16 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git, GitHub, VS Code, Postman"/>
+
+**Systems and networking**
+
+<img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Linux, Windows"/>
+
+<img src="https://img.shields.io/badge/Cisco-242938?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
+<img src="https://img.shields.io/badge/VMware-242938?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/>
 
 </div>
-
 <img src="./assets/shelf.svg" width="100%" alt="An illustrated bookshelf with an owl, a lamp, a warm drink and a chess knight"/>
 
 ## Activity
