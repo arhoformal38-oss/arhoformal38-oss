@@ -18,7 +18,6 @@
 I like taking a complex problem apart, understanding why it behaves the way it does, and building something useful from the pieces.
 
 - 🎓 Final-year Computer Science student
-- 🔭 Working on **SARMS**, my team's graduation project
 - 🧠 Exploring machine learning, computer vision and text classification
 - 🌱 Clear thinking and steady progress over quick shortcuts
 
@@ -33,22 +32,6 @@ I like taking a complex problem apart, understanding why it behaves the way it d
 | 🦉 | Quiet focus and depth over noise |
 | 🛡️ | I check, test and keep a backup plan |
 
-## Featured project
-
-### 🎓 SARMS: Smart Attendance and Resource Management System
-
-A web platform that takes lecture attendance with face recognition and manages a university's courses, rooms and resources, in Arabic and English.
-
-<img src="./assets/sarms-pipeline.svg" width="100%" alt="Camera, find faces, recognise, check for a live person, save attendance"/>
-
-| Part | What it covers |
-|---|---|
-| **Attendance** | Live recognition, a check against printed and on-screen photos, and manual correction |
-| **Management** | Class lists, timetable, rooms, equipment booking and fault reports |
-| **Security** | Encrypted face data, two-step verification and an audit log |
-| **Built with** | React, Node.js, Express, MariaDB, Flask, PyTorch |
-
-<sub>Graduation project by a team of three. The repository is private for now.</sub>
 
 ### 🏔️ Mountain Observatory and Campsite
 
