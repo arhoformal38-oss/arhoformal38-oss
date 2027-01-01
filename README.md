@@ -1,8 +1,4 @@
-from pathlib import Path
 
-username = "arhoformal38-oss"
-
-readme = r'''<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172B3A,100:526A7A&height=210&section=header&text=Hello%20there&fontSize=52&fontColor=E8EEF2&animation=fadeIn&fontAlignY=38&desc=Curiosity%20%7C%20Logic%20%7C%20Building&descAlignY=60&descSize=16" width="100%" alt="Profile banner"/>
 
