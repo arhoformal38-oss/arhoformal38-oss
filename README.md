@@ -49,14 +49,18 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 
 <img src="https://img.shields.io/badge/JavaFX-242938?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
 <img src="https://img.shields.io/badge/Android-242938?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-
 **Web**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,php,mysql&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL"/>
 
-**AI and computer vision**
+<img src="https://img.shields.io/badge/WebGL-242938?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL"/>
+
+**AI, computer vision and NLP**
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,flask&theme=dark" alt="Python, PyTorch, OpenCV, Flask"/>
+
+<img src="https://img.shields.io/badge/NumPy-242938?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/NLP-242938?style=for-the-badge" alt="NLP"/>
 
 **Tools**
 
