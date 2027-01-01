@@ -1,91 +1,91 @@
+<div align="center">
 
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Rand. A night sky, an observatory and a chess knight drawn in stars"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172B3A,100:526A7A&height=210&section=header&text=Hello%20there&fontSize=52&fontColor=E8EEF2&animation=fadeIn&fontAlignY=38&desc=Curiosity%20%7C%20Logic%20%7C%20Building&descAlignY=60&descSize=16" width="100%" alt="Profile banner"/>
-
-<a href="https://github.com/arhoformal38-oss">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=900&color=A9BBC8&center=true&vCenter=true&width=570&lines=Think+deeply.+Build+with+purpose.;Learning+how+things+work+under+the+surface.;Turning+ideas+into+working+solutions." alt="Typing introduction"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=6F8FA3&center=true&vCenter=true&width=600&lines=Final-year+Computer+Science+student;Full-stack+web+%2B+computer+vision;Learning+how+things+work+under+the+surface" alt="Final-year Computer Science student, full-stack web and computer vision"/>
 
 <br/>
 
-<a href="https://github.com/arhoformal38-oss">
-  <img src="https://img.shields.io/badge/GitHub-arhoformal38--oss-172B3A?style=flat-square&logo=github&logoColor=white" alt="GitHub username"/>
-</a>
-<img src="https://img.shields.io/badge/ mindset-analytical-526A7A?style=flat-square" alt="Analytical mindset"/>
-<img src="https://img.shields.io/badge/status-always%20learning-526A7A?style=flat-square" alt="Always learning"/>
+<img src="https://img.shields.io/badge/INTJ-5w6-7C6A4B?style=for-the-badge" alt="INTJ, 5w6"/>
+<img src="https://img.shields.io/badge/focus-full--stack%20web-172B3A?style=for-the-badge" alt="Focus: full-stack web"/>
+<img src="https://img.shields.io/badge/exploring-computer%20vision-2F4A5C?style=for-the-badge" alt="Exploring: computer vision"/>
+<img src="https://img.shields.io/badge/status-always%20learning-526A7A?style=for-the-badge" alt="Status: always learning"/>
 
 </div>
 
----
+## About me
 
-## About Me
+I like taking a complex problem apart, understanding why it behaves the way it does, and building something useful from the pieces.
 
-I'm a computing student interested in understanding how technology works and using it to solve practical problems.
+- 🎓 Final-year Computer Science student
+- 🔭 Working on **SARMS**, my team's graduation project
+- 🧠 Exploring machine learning, computer vision and text classification
+- 🌱 Clear thinking and steady progress over quick shortcuts
 
-I enjoy exploring ideas, breaking complex problems into smaller parts, and learning by building. I value clear thinking, curiosity, and steady progress over quick shortcuts.
+## How I think
 
-- 🧠 Interested in analytical thinking and problem-solving.
-- 💻 Exploring software development, AI, and computer vision.
-- 🔍 Enjoy understanding the reasoning behind how systems work.
-- 📚 Always learning, experimenting, and improving.
-- 🛠️ Interested in turning concepts into practical projects.
+<img src="./assets/thinking.svg" width="100%" alt="Observe, question, model, build, refine, then start again"/>
 
-## Areas I'm Exploring
+| | In practice |
+|:---:|---|
+| ♟️ | I plan a few moves ahead, then start |
+| 🔍 | I want to know *why* it works, not only that it works |
+| 🦉 | Quiet focus and depth over noise |
+| 🛡️ | I check, test and keep a backup plan |
+
+## Featured project
+
+### 🎓 SARMS: Smart Attendance and Resource Management System
+
+A web platform that takes lecture attendance with face recognition and manages a university's courses, rooms and resources, in Arabic and English.
+
+<img src="./assets/sarms-pipeline.svg" width="100%" alt="Camera, find faces, recognise, check for a live person, save attendance"/>
+
+| Part | What it covers |
+|---|---|
+| **Attendance** | Live recognition, a check against printed and on-screen photos, and manual correction |
+| **Management** | Class lists, timetable, rooms, equipment booking and fault reports |
+| **Security** | Encrypted face data, two-step verification and an audit log |
+| **Built with** | React, Node.js, Express, MariaDB, Flask, PyTorch |
+
+<sub>Graduation project by a team of three. The repository is private for now.</sub>
+
+### 🏔️ Mountain Observatory and Campsite
+
+An animated 3D scene made with WebGL and JavaScript by a team of four, using hierarchical modelling and geometric transformations.
+
+[**View the repository →**](https://github.com/malakbattat/Mountain-Observatory-and-Campsite)
+
+## Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,express,mysql,opencv,git,github,vscode&theme=dark" alt="Technologies and tools"/>
+**Web**
+
+<img src="https://skillicons.dev/icons?i=js,react,vite,tailwind,nodejs,express,mysql&theme=dark" alt="JavaScript, React, Vite, Tailwind CSS, Node.js, Express, MySQL"/>
+
+**AI and computer vision**
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,flask&theme=dark" alt="Python, PyTorch, OpenCV, Flask"/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"/>
 
 </div>
 
-- **Software Development** — building web applications and understanding full-stack systems.
-- **Artificial Intelligence** — exploring machine learning and computer vision concepts.
-- **Data & NLP** — working with datasets and text classification.
-- **Problem Solving** — approaching technical challenges through analysis and experimentation.
+<img src="./assets/shelf.svg" width="100%" alt="An illustrated bookshelf with an owl, a lamp, a warm drink and a chess knight"/>
 
-## Selected Projects
-
-### Smart Attendance & Resource Management System (SARMS)
-
-A graduation project focused on smarter attendance management and classroom resource organization. The planned system brings together face-recognition attendance, QR fallback, session management, and reporting.
-
-*Project stage: development and refinement.*
-
-
-### Mountain Observatory and Campsite
-
-A collaborative WebGL project exploring 3D shapes, scene construction, and interactive graphics.
-
-[View repository →](https://github.com/malakbattat/Mountain-Observatory-and-Campsite)
-
-## GitHub Overview
+## Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arhoformal38-oss&show_icons=true&hide_border=true&bg_color=00000000&title_color=A9BBC8&text_color=C7D0D8&icon_color=8FA9BA&rank_icon=github" alt="GitHub statistics"/>
+<img src="https://streak-stats.demolab.com?user=arhoformal38-oss&hide_border=true&background=00000000&ring=6F8FA3&fire=6F8FA3&currStreakNum=6F8FA3&sideNums=6F8FA3&currStreakLabel=6F8FA3&sideLabels=6F8FA3&dates=7D8E99" alt="GitHub contribution streak"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arhoformal38-oss&layout=compact&hide_border=true&bg_color=00000000&title_color=A9BBC8&text_color=C7D0D8" alt="Most used languages"/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=arhoformal38-oss&hide_border=true&background=00000000&ring=A9BBC8&fire=8FA9BA&currStreakLabel=A9BBC8&sideLabels=C7D0D8&dates=8493A0" alt="GitHub contribution streak"/>
+> *Understand deeply. Question intelligently. Create purposefully.*
 
-</div>
-
-## Beyond the Code
-
-I like learning across different areas, asking questions, and finding the connections between ideas. For me, the process matters: understand the problem, explore possible solutions, build, reflect, and improve.
-
-<div align="center">
-
-### “Understand deeply. Question intelligently. Create purposefully.”
-
-*Less noise, more substance. Always evolving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:526A7A,55:172B3A,100:0B1220&height=110&section=footer" width="100%" alt="Decorative footer"/>
+<img src="./assets/footer.svg" width="100%" alt="Less noise, more substance"/>
 
 </div>
-'''
-
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path.name} ({path.stat().st_size:,} bytes)")
-
