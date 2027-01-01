@@ -50,10 +50,9 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 <img src="https://img.shields.io/badge/JavaFX-242938?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
 <img src="https://img.shields.io/badge/Android-242938?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
 
-
 **Web**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,php,mysql&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap,nodejs,express,php,mysql&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Bootstrap, Node.js, Express, PHP, MySQL"/>
 
 <img src="https://img.shields.io/badge/WebGL-242938?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL"/>
 
@@ -63,6 +62,10 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 
 <img src="https://img.shields.io/badge/NumPy-242938?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/NLP-242938?style=for-the-badge" alt="NLP"/>
+<img src="https://img.shields.io/badge/Hugging_Face-242938?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Jupyter-242938?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Google_Colab-242938?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+<img src="https://img.shields.io/badge/Kaggle-242938?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
 
 **Tools**
 
@@ -76,7 +79,6 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 <img src="https://img.shields.io/badge/VMware-242938?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/>
 
 </div>
-<img src="./assets/shelf.svg" width="100%" alt="An illustrated bookshelf with an owl, a lamp, a warm drink and a chess knight"/>
 
 ## Activity
 
