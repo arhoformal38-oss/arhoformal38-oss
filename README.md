@@ -49,6 +49,8 @@ An animated 3D scene made with WebGL and JavaScript by a team of four, using hie
 
 <img src="https://img.shields.io/badge/JavaFX-242938?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
 <img src="https://img.shields.io/badge/Android-242938?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+
+
 **Web**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,php,mysql&theme=dark" alt="HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL"/>
